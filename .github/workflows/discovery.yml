@@ -1,0 +1,63 @@
+name: Daily event discovery (opt-in)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: discovery-state
+  cancel-in-progress: false
+jobs:
+  discover:
+    if: vars.ENABLE_DISCOVERY == 'true'
+    runs-on: ubuntu-latest
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore dedicated discovery database
+        run: |
+          mkdir -p data
+          if git ls-remote --exit-code --heads origin discovery-state; then
+            git fetch origin refs/heads/discovery-state:refs/remotes/origin/discovery-state
+            git show refs/remotes/origin/discovery-state:discovery.sqlite > data/discovery.sqlite
+          else
+            rc=$?
+            if [ "$rc" != 2 ]; then exit "$rc"; fi
+          fi
+      - run: python -m sri --db data/discovery.sqlite sources config/sources.csv
+      - name: Collect and record failures
+        id: collect
+        continue-on-error: true
+        run: python -m sri --db data/discovery.sqlite discover
+      - run: python -m sri --db data/discovery.sqlite export --out discovery-exports
+      - name: Verify discovery state contains no transcripts
+        run: |
+          python -c "import sqlite3; c=sqlite3.connect('data/discovery.sqlite'); assert c.execute('SELECT COUNT(*) FROM documents').fetchone()[0] == 0; assert c.execute('SELECT COUNT(*) FROM acquisition_jobs').fetchone()[0] == 0; assert c.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'"
+      - name: Persist discovery-only state
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          tmp=$(mktemp -d)
+          cp data/discovery.sqlite "$tmp/discovery.sqlite"
+          if git show-ref --verify --quiet refs/remotes/origin/discovery-state; then
+            git worktree add --detach "$tmp/work" origin/discovery-state
+          else
+            git worktree add --detach "$tmp/work" HEAD
+            git -C "$tmp/work" switch --orphan discovery-state
+          fi
+          cp "$tmp/discovery.sqlite" "$tmp/work/discovery.sqlite"
+          git -C "$tmp/work" add -f discovery.sqlite
+          git -C "$tmp/work" commit -m 'Update discovery state' || git -C "$tmp/work" diff --cached --quiet
+          git -C "$tmp/work" push origin HEAD:refs/heads/discovery-state
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery-exports
+          path: discovery-exports/
+      - name: Surface collection failures
+        if: steps.collect.outcome == 'failure'
+        run: exit 1

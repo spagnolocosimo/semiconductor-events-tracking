@@ -115,3 +115,8 @@ Methods:
 The normalized speaker format is `[CEO | Name | prepared]`, `[analyst | Name | qa]`, etc. Only use source-verified speaker and section labels. Quality export includes word counts, labeled-word counts, Q&A word counts, declared completeness and review flags. It is not a measured transcription accuracy score. Cross-source selection prefers declared full transcripts to unknown and partial ones, then applies the existing publication-date tie-break. Latest revision within each source is still used.
 
 New exports: `transcript_quality.csv`, `transcript_quality.json`. Raw transcript text remains in the private SQLite database. Derived exports still require contractual review before commercial publication. Protect private database and exports with appropriate access controls and backups. No automatic transcript/webcast discovery, paid-provider connectors, live API testing, speaker diarization or audio chunk assembly is implemented in this release. These remain follow-up tasks. See `examples/acquisition_jobs.json` and `tests/test_acquisition.py`.
+
+
+## v0.3.2 — Historical discovery
+
+The scheduled workflow requests SEC recent submissions from 2023-01-01 onward. This is a lower date bound, not a guarantee of full historical coverage: archived submissions and non-US issuer call calendars require separate adapters. The state branch now retains the latest public event CSV/JSON and source health reports in `exports/`. Source health counts filings and notices, not verified earnings calls. No transcripts are published. Eleven additional US registrants are configured; verify source health and issuer identity after the first run. Manual runs can override the start date.

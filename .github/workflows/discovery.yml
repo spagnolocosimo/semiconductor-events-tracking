@@ -1,6 +1,11 @@
 name: Daily event discovery (opt-in)
 on:
   workflow_dispatch:
+    inputs:
+      since:
+        description: 'Earliest filing date (YYYY-MM-DD)'
+        default: '2023-01-01'
+        type: string
   schedule:
     - cron: '15 5 * * *'
 permissions:
@@ -15,8 +20,8 @@ jobs:
     env:
       SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Restore dedicated discovery database
@@ -33,7 +38,9 @@ jobs:
       - name: Collect and record failures
         id: collect
         continue-on-error: true
-        run: python -m sri --db data/discovery.sqlite discover
+        env:
+          DISCOVERY_SINCE: ${{ inputs.since || '2023-01-01' }}
+        run: python -m sri --db data/discovery.sqlite discover --since "$DISCOVERY_SINCE"
       - run: python -m sri --db data/discovery.sqlite export --out discovery-exports
       - name: Verify discovery state contains no transcripts
         run: |
@@ -51,10 +58,12 @@ jobs:
             git -C "$tmp/work" switch --orphan discovery-state
           fi
           cp "$tmp/discovery.sqlite" "$tmp/work/discovery.sqlite"
-          git -C "$tmp/work" add -f discovery.sqlite
+          mkdir -p "$tmp/work/exports"
+          cp discovery-exports/events.csv discovery-exports/event_sources.csv discovery-exports/event_observations.csv discovery-exports/discovery.json discovery-exports/source_health.csv discovery-exports/source_health.json "$tmp/work/exports/"
+          git -C "$tmp/work" add -f discovery.sqlite exports
           git -C "$tmp/work" commit -m 'Update discovery state' || git -C "$tmp/work" diff --cached --quiet
           git -C "$tmp/work" push origin HEAD:refs/heads/discovery-state
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: discovery-exports
           path: discovery-exports/

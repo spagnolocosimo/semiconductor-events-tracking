@@ -1,0 +1,1222 @@
+{
+  "event_sources": [
+    {
+      "event_id": "disc-002b41d9e9b8b56c8c40eb686642ff12",
+      "source_id": "sec-klac",
+      "external_id": "0000319201-26-000014",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000014/0000319201-26-000014-index.html",
+      "published_date": "2026-04-29",
+      "first_seen": "2026-12-16T14:23:00.261612+00:00",
+      "last_seen": "2026-12-16T14:23:00.261613+00:00"
+    },
+    {
+      "event_id": "disc-0252c0babce76fc5acae7d7f800e7565",
+      "source_id": "sec-meta",
+      "external_id": "0001628280-26-050596",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050596/0001628280-26-050596-index.html",
+      "published_date": "2026-07-29",
+      "first_seen": "2026-12-16T14:23:00.829507+00:00",
+      "last_seen": "2026-12-16T14:23:00.829509+00:00"
+    },
+    {
+      "event_id": "disc-03ea2b357dfddfbfc267129656c4ccbd",
+      "source_id": "sec-mrvl",
+      "external_id": "0001835632-26-000006",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/0001835632-26-000006-index.html",
+      "published_date": "2026-03-05",
+      "first_seen": "2026-12-16T14:23:01.114787+00:00",
+      "last_seen": "2026-12-16T14:23:01.114788+00:00"
+    },
+    {
+      "event_id": "disc-05e07a5fa049f8e2537d5bb29d1cbed8",
+      "source_id": "sec-amat",
+      "external_id": "0001628280-26-007661",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026007661/0001628280-26-007661-index.html",
+      "published_date": "2026-02-12",
+      "first_seen": "2026-12-16T14:22:55.909076+00:00",
+      "last_seen": "2026-12-16T14:22:55.909077+00:00"
+    },
+    {
+      "event_id": "disc-0897d89249e8f03dea357374ff851e28",
+      "source_id": "sec-intc",
+      "external_id": "0000050863-26-000009",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/0000050863-26-000009-index.html",
+      "published_date": "2026-01-22",
+      "first_seen": "2026-12-16T14:22:59.889316+00:00",
+      "last_seen": "2026-12-16T14:22:59.889317+00:00"
+    },
+    {
+      "event_id": "disc-0e0707f1c7eeff66320e9fc4a6a90fd1",
+      "source_id": "sec-cdns",
+      "external_id": "0000813672-26-000044",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000044/0000813672-26-000044-index.html",
+      "published_date": "2026-04-27",
+      "first_seen": "2026-12-16T14:22:57.440349+00:00",
+      "last_seen": "2026-12-16T14:22:57.440351+00:00"
+    },
+    {
+      "event_id": "disc-0f8e4175ec4ce516560cb28bbd8700d5",
+      "source_id": "sec-ter",
+      "external_id": "0001193125-26-188706",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526188706/0001193125-26-188706-index.html",
+      "published_date": "2026-04-29",
+      "first_seen": "2026-12-16T14:23:03.006577+00:00",
+      "last_seen": "2026-12-16T14:23:03.006579+00:00"
+    },
+    {
+      "event_id": "disc-10941ad32c5cbc3eade9a2f2d1357c2d",
+      "source_id": "sec-amkr",
+      "external_id": "0001047127-26-000049",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000049/0001047127-26-000049-index.html",
+      "published_date": "2026-10-26",
+      "first_seen": "2026-12-16T14:22:56.565625+00:00",
+      "last_seen": "2026-12-16T14:22:56.565628+00:00"
+    },
+    {
+      "event_id": "disc-110adaf1b49d7d05d6d94a1e39a15b0c",
+      "source_id": "sec-qcom",
+      "external_id": "0000804328-26-000060",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000060/0000804328-26-000060-index.html",
+      "published_date": "2026-04-29",
+      "first_seen": "2026-12-16T14:23:02.285844+00:00",
+      "last_seen": "2026-12-16T14:23:02.285845+00:00"
+    },
+    {
+      "event_id": "disc-131758bff51ed8aee78d90d972a694b6",
+      "source_id": "sec-mu",
+      "external_id": "0000723125-26-000004",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000004/0000723125-26-000004-index.html",
+      "published_date": "2026-03-18",
+      "first_seen": "2026-12-16T14:23:01.707535+00:00",
+      "last_seen": "2026-12-16T14:23:01.707536+00:00"
+    },
+    {
+      "event_id": "disc-1560148d0f529a91072fe1d126e6b09a",
+      "source_id": "sec-msft",
+      "external_id": "0001193125-26-436122",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/0001193125-26-436122-index.html",
+      "published_date": "2026-10-28",
+      "first_seen": "2026-12-16T14:23:01.402185+00:00",
+      "last_seen": "2026-12-16T14:23:01.402189+00:00"
+    },
+    {
+      "event_id": "disc-1dd3cb7ef17f5198ad9a4375c4f9dbb2",
+      "source_id": "sec-mrvl",
+      "external_id": "0001835632-26-000022",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/0001835632-26-000022-index.html",
+      "published_date": "2026-08-27",
+      "first_seen": "2026-12-16T14:23:01.114638+00:00",
+      "last_seen": "2026-12-16T14:23:01.114640+00:00"
+    },
+    {
+      "event_id": "disc-2279037444a95debb2d008d56a21b44c",
+      "source_id": "sec-mrvl",
+      "external_id": "0001835632-26-000014",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000014/0001835632-26-000014-index.html",
+      "published_date": "2026-05-27",
+      "first_seen": "2026-12-16T14:23:01.114725+00:00",
+      "last_seen": "2026-12-16T14:23:01.114727+00:00"
+    },
+    {
+      "event_id": "disc-2530b85fe8f382a07e719cf690a2bef9",
+      "source_id": "sec-lrcx",
+      "external_id": "0000707549-26-000033",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000033/0000707549-26-000033-index.html",
+      "published_date": "2026-07-29",
+      "first_seen": "2026-12-16T14:23:00.543976+00:00",
+      "last_seen": "2026-12-16T14:23:00.543979+00:00"
+    },
+    {
+      "event_id": "disc-2aeba6cf3816daab7fba6825b1c0f598",
+      "source_id": "sec-amat",
+      "external_id": "0001628280-26-035071",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/0001628280-26-035071-index.html",
+      "published_date": "2026-05-14",
+      "first_seen": "2026-12-16T14:22:55.909001+00:00",
+      "last_seen": "2026-12-16T14:22:55.909003+00:00"
+    },
+    {
+      "event_id": "disc-2d06809199e512d4c2a8e332bf24c3e9",
+      "source_id": "sec-avgo",
+      "external_id": "0001730168-26-000011",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/0001730168-26-000011-index.html",
+      "published_date": "2026-03-04",
+      "first_seen": "2026-12-16T14:22:57.149253+00:00",
+      "last_seen": "2026-12-16T14:22:57.149255+00:00"
+    },
+    {
+      "event_id": "disc-30e54ff0d1a2b83a1146e4cfeb373792",
+      "source_id": "sec-entg",
+      "external_id": "0001101302-26-000146",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/0001101302-26-000146-index.html",
+      "published_date": "2026-08-04",
+      "first_seen": "2026-12-16T14:22:59.175713+00:00",
+      "last_seen": "2026-12-16T14:22:59.175714+00:00"
+    },
+    {
+      "event_id": "disc-316a30b809d14d1726e707cc699b9675",
+      "source_id": "sec-msft",
+      "external_id": "0001193125-26-191457",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191457/0001193125-26-191457-index.html",
+      "published_date": "2026-04-29",
+      "first_seen": "2026-12-16T14:23:01.402450+00:00",
+      "last_seen": "2026-12-16T14:23:01.402452+00:00"
+    },
+    {
+      "event_id": "disc-37cd559e8a7e63441868ebe99f7a2dec",
+      "source_id": "sec-cdns",
+      "external_id": "0000813672-26-000013",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000013/0000813672-26-000013-index.html",
+      "published_date": "2026-02-17",
+      "first_seen": "2026-12-16T14:22:57.440425+00:00",
+      "last_seen": "2026-12-16T14:22:57.440427+00:00"
+    },
+    {
+      "event_id": "disc-3b0659c6c497a9ea24e95104dc9ce43c",
+      "source_id": "sec-entg",
+      "external_id": "0001101302-26-000009",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000009/0001101302-26-000009-index.html",
+      "published_date": "2026-02-10",
+      "first_seen": "2026-12-16T14:22:59.175863+00:00",
+      "last_seen": "2026-12-16T14:22:59.175864+00:00"
+    },
+    {
+      "event_id": "disc-3c57ad6a6042cd53bfa34cddd77be783",
+      "source_id": "sec-avgo",
+      "external_id": "0001730168-26-000051",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000051/0001730168-26-000051-index.html",
+      "published_date": "2026-06-03",
+      "first_seen": "2026-12-16T14:22:57.149183+00:00",
+      "last_seen": "2026-12-16T14:22:57.149185+00:00"
+    },
+    {
+      "event_id": "disc-3e42a2524d7f5350d54af17a94cc0a69",
+      "source_id": "sec-qcom",
+      "external_id": "0000804328-26-000085",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000085/0000804328-26-000085-index.html",
+      "published_date": "2026-07-29",
+      "first_seen": "2026-12-16T14:23:02.285761+00:00",
+      "last_seen": "2026-12-16T14:23:02.285763+00:00"
+    },
+    {
+      "event_id": "disc-4124e509b687adbf8bc34dd6c843cc01",
+      "source_id": "sec-ter",
+      "external_id": "0001193125-26-034348",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526034348/0001193125-26-034348-index.html",
+      "published_date": "2026-02-03",
+      "first_seen": "2026-12-16T14:23:03.006694+00:00",
+      "last_seen": "2026-12-16T14:23:03.006696+00:00"
+    },
+    {
+      "event_id": "disc-4428f2dc1874329ee86a816f6c77de18",
+      "source_id": "sec-lrcx",
+      "external_id": "0000707549-26-000006",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000006/0000707549-26-000006-index.html",
+      "published_date": "2026-01-28",
+      "first_seen": "2026-12-16T14:23:00.544193+00:00",
+      "last_seen": "2026-12-16T14:23:00.544195+00:00"
+    },
+    {
+      "event_id": "disc-4499e7c09f517e648a6117f429715400",
+      "source_id": "sec-snps",
+      "external_id": "0001193125-26-368620",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526368620/0001193125-26-368620-index.html",
+      "published_date": "2026-08-26",
+      "first_seen": "2026-12-16T14:23:02.574221+00:00",
+      "last_seen": "2026-12-16T14:23:02.574223+00:00"
+    },
+    {
+      "event_id": "disc-47b85b54177e137276d3efad7735a815",
+      "source_id": "sec-amkr",
+      "external_id": "0001047127-26-000043",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000043/0001047127-26-000043-index.html",
+      "published_date": "2026-07-27",
+      "first_seen": "2026-12-16T14:22:56.565823+00:00",
+      "last_seen": "2026-12-16T14:22:56.565825+00:00"
+    },
+    {
+      "event_id": "disc-4c5c5406348aedd511ab9cc911657c6d",
+      "source_id": "sec-qcom",
+      "external_id": "0000804328-26-000016",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000016/0000804328-26-000016-index.html",
+      "published_date": "2026-02-04",
+      "first_seen": "2026-12-16T14:23:02.285933+00:00",
+      "last_seen": "2026-12-16T14:23:02.285935+00:00"
+    },
+    {
+      "event_id": "disc-4f287207c580736eaf01dfb72bd1a21e",
+      "source_id": "sec-ter",
+      "external_id": "0001193125-26-321933",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526321933/0001193125-26-321933-index.html",
+      "published_date": "2026-07-29",
+      "first_seen": "2026-12-16T14:23:03.006496+00:00",
+      "last_seen": "2026-12-16T14:23:03.006498+00:00"
+    },
+    {
+      "event_id": "disc-5106bf9b5487c6aab4f60ddc7a16d4bb",
+      "source_id": "sec-amd",
+      "external_id": "0000002488-26-000121",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/0000002488-26-000121-index.html",
+      "published_date": "2026-08-04",
+      "first_seen": "2026-12-16T14:22:56.192101+00:00",
+      "last_seen": "2026-12-16T14:22:56.192103+00:00"
+    },
+    {
+      "event_id": "disc-518eeacad6e69bb6f3f3271182684566",
+      "source_id": "sec-googl",
+      "external_id": "0001652044-26-000066",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/0001652044-26-000066-index.html",
+      "published_date": "2026-07-22",
+      "first_seen": "2026-12-16T14:22:59.501577+00:00",
+      "last_seen": "2026-12-16T14:22:59.501579+00:00"
+    },
+    {
+      "event_id": "disc-51f53911b56b3c41af301c18d914e1ad",
+      "source_id": "sec-mu",
+      "external_id": "0000723125-26-000013",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/0000723125-26-000013-index.html",
+      "published_date": "2026-06-24",
+      "first_seen": "2026-12-16T14:23:01.707395+00:00",
+      "last_seen": "2026-12-16T14:23:01.707397+00:00"
+    },
+    {
+      "event_id": "disc-52f3a59bdd0460c80482503189c2db76",
+      "source_id": "sec-amzn",
+      "external_id": "0001018724-26-000024",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/0001018724-26-000024-index.html",
+      "published_date": "2026-07-30",
+      "first_seen": "2026-12-16T14:22:56.861338+00:00",
+      "last_seen": "2026-12-16T14:22:56.861340+00:00"
+    },
+    {
+      "event_id": "disc-54a01577074001b914d71aecc88b2e44",
+      "source_id": "sec-meta",
+      "external_id": "0001628280-26-003832",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003832/0001628280-26-003832-index.html",
+      "published_date": "2026-01-28",
+      "first_seen": "2026-12-16T14:23:00.829700+00:00",
+      "last_seen": "2026-12-16T14:23:00.829702+00:00"
+    },
+    {
+      "event_id": "disc-5978a7ba209fc0ff01af38e6fc9542b3",
+      "source_id": "sec-amkr",
+      "external_id": "0001047127-26-000017",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000017/0001047127-26-000017-index.html",
+      "published_date": "2026-04-27",
+      "first_seen": "2026-12-16T14:22:56.565900+00:00",
+      "last_seen": "2026-12-16T14:22:56.565902+00:00"
+    },
+    {
+      "event_id": "disc-5a89c047aa779a5720ce8d090c622400",
+      "source_id": "sec-snps",
+      "external_id": "0001193125-26-071601",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526071601/0001193125-26-071601-index.html",
+      "published_date": "2026-02-25",
+      "first_seen": "2026-12-16T14:23:02.574405+00:00",
+      "last_seen": "2026-12-16T14:23:02.574407+00:00"
+    },
+    {
+      "event_id": "disc-5b24b4785b0c085329e6a14a4b1bfdc5",
+      "source_id": "sec-meta",
+      "external_id": "0001628280-26-028364",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028364/0001628280-26-028364-index.html",
+      "published_date": "2026-04-29",
+      "first_seen": "2026-12-16T14:23:00.829584+00:00",
+      "last_seen": "2026-12-16T14:23:00.829586+00:00"
+    },
+    {
+      "event_id": "disc-5e51db998148b34871cbc2b0f3e4960f",
+      "source_id": "sec-nvda",
+      "external_id": "0001045810-26-000019",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/0001045810-26-000019-index.html",
+      "published_date": "2026-02-25",
+      "first_seen": "2026-12-16T14:23:01.989787+00:00",
+      "last_seen": "2026-12-16T14:23:01.989789+00:00"
+    },
+    {
+      "event_id": "disc-5edc8643266f4a3cf05b8bbc74d10188",
+      "source_id": "sec-intc",
+      "external_id": "0000050863-26-000077",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000077/0000050863-26-000077-index.html",
+      "published_date": "2026-04-23",
+      "first_seen": "2026-12-16T14:22:59.889247+00:00",
+      "last_seen": "2026-12-16T14:22:59.889249+00:00"
+    },
+    {
+      "event_id": "disc-60a04281b6eb94abdec362426b70f0f9",
+      "source_id": "sec-googl",
+      "external_id": "0001652044-26-000080",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/0001652044-26-000080-index.html",
+      "published_date": "2026-10-28",
+      "first_seen": "2026-12-16T14:22:59.501416+00:00",
+      "last_seen": "2026-12-16T14:22:59.501420+00:00"
+    },
+    {
+      "event_id": "disc-67c6c5dcf2b84746ba474919022935f0",
+      "source_id": "sec-amzn",
+      "external_id": "0001018724-26-000038",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/0001018724-26-000038-index.html",
+      "published_date": "2026-10-29",
+      "first_seen": "2026-12-16T14:22:56.861183+00:00",
+      "last_seen": "2026-12-16T14:22:56.861188+00:00"
+    },
+    {
+      "event_id": "disc-6b77a2ba3b6793e54361bd97d073793b",
+      "source_id": "sec-mrvl",
+      "external_id": "0001104659-26-133339",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.html",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-16T14:23:01.114416+00:00",
+      "last_seen": "2026-12-16T14:23:01.114419+00:00"
+    },
+    {
+      "event_id": "disc-6f70f31c98d67ae995c01ee0848bba96",
+      "source_id": "sec-lrcx",
+      "external_id": "0000707549-26-000020",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000020/0000707549-26-000020-index.html",
+      "published_date": "2026-04-22",
+      "first_seen": "2026-12-16T14:23:00.544106+00:00",
+      "last_seen": "2026-12-16T14:23:00.544108+00:00"
+    },
+    {
+      "event_id": "disc-6fa577d16a7ddcd53c0c9fdb09d6b48c",
+      "source_id": "sec-amkr",
+      "external_id": "0001047127-26-000007",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000007/0001047127-26-000007-index.html",
+      "published_date": "2026-02-09",
+      "first_seen": "2026-12-16T14:22:56.565968+00:00",
+      "last_seen": "2026-12-16T14:22:56.565970+00:00"
+    },
+    {
+      "event_id": "disc-7255b275ceba1872efaa837759cc6f7c",
+      "source_id": "sec-snps",
+      "external_id": "0001193125-26-241911",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526241911/0001193125-26-241911-index.html",
+      "published_date": "2026-05-27",
+      "first_seen": "2026-12-16T14:23:02.574300+00:00",
+      "last_seen": "2026-12-16T14:23:02.574302+00:00"
+    },
+    {
+      "event_id": "disc-72b9e331e619fff0331fcbafae768660",
+      "source_id": "sec-cdns",
+      "external_id": "0000813672-26-000089",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/0000813672-26-000089-index.html",
+      "published_date": "2026-07-27",
+      "first_seen": "2026-12-16T14:22:57.440273+00:00",
+      "last_seen": "2026-12-16T14:22:57.440275+00:00"
+    },
+    {
+      "event_id": "disc-7d1fcadfdfe59072dfcd9707a4a7b8fa",
+      "source_id": "sec-googl",
+      "external_id": "0001652044-26-000012",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/0001652044-26-000012-index.html",
+      "published_date": "2026-02-04",
+      "first_seen": "2026-12-16T14:22:59.501764+00:00",
+      "last_seen": "2026-12-16T14:22:59.501766+00:00"
+    },
+    {
+      "event_id": "disc-841b4091032c80f1835d66df8946b87d",
+      "source_id": "sec-meta",
+      "external_id": "0001628280-26-066700",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/0001628280-26-066700-index.html",
+      "published_date": "2026-10-21",
+      "first_seen": "2026-12-16T14:23:00.829362+00:00",
+      "last_seen": "2026-12-16T14:23:00.829366+00:00"
+    },
+    {
+      "event_id": "disc-845258bf6ef02738d430d27a397606e5",
+      "source_id": "sec-cdns",
+      "external_id": "0000813672-26-000116",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/0000813672-26-000116-index.html",
+      "published_date": "2026-10-26",
+      "first_seen": "2026-12-16T14:22:57.440126+00:00",
+      "last_seen": "2026-12-16T14:22:57.440130+00:00"
+    },
+    {
+      "event_id": "disc-88e92be83c756addcb6d1a94a7391d0f",
+      "source_id": "sec-qcom",
+      "external_id": "0000804328-26-000127",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/0000804328-26-000127-index.html",
+      "published_date": "2026-11-04",
+      "first_seen": "2026-12-16T14:23:02.285554+00:00",
+      "last_seen": "2026-12-16T14:23:02.285558+00:00"
+    },
+    {
+      "event_id": "disc-93a1cbbd88aa34097421f8118f7472cc",
+      "source_id": "sec-intc",
+      "external_id": "0000050863-26-000188",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/0000050863-26-000188-index.html",
+      "published_date": "2026-10-29",
+      "first_seen": "2026-12-16T14:06:09.827203+00:00",
+      "last_seen": "2026-12-16T14:22:59.888841+00:00"
+    },
+    {
+      "event_id": "disc-977f76ab2e6af7cbcb0b1df877a70805",
+      "source_id": "sec-amat",
+      "external_id": "0001628280-26-056699",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/0001628280-26-056699-index.html",
+      "published_date": "2026-08-13",
+      "first_seen": "2026-12-16T14:22:55.908872+00:00",
+      "last_seen": "2026-12-16T14:22:55.908875+00:00"
+    },
+    {
+      "event_id": "disc-9787e0d04cb6a216c3e569a4d1bcafc4",
+      "source_id": "sec-nvda",
+      "external_id": "0001045810-26-000073",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/0001045810-26-000073-index.html",
+      "published_date": "2026-08-26",
+      "first_seen": "2026-12-16T14:23:01.989572+00:00",
+      "last_seen": "2026-12-16T14:23:01.989574+00:00"
+    },
+    {
+      "event_id": "disc-9c8d024de8a465f908a2bf5ba35e8ed7",
+      "source_id": "sec-nvda",
+      "external_id": "0001045810-26-000051",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/0001045810-26-000051-index.html",
+      "published_date": "2026-05-20",
+      "first_seen": "2026-12-16T14:23:01.989713+00:00",
+      "last_seen": "2026-12-16T14:23:01.989715+00:00"
+    },
+    {
+      "event_id": "disc-9da71923211066da063dd03722976737",
+      "source_id": "sec-ter",
+      "external_id": "0001193125-26-434981",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526434981/0001193125-26-434981-index.html",
+      "published_date": "2026-10-28",
+      "first_seen": "2026-12-16T14:23:03.006344+00:00",
+      "last_seen": "2026-12-16T14:23:03.006348+00:00"
+    },
+    {
+      "event_id": "disc-a040b9586583639f337da886193811fb",
+      "source_id": "sec-amd",
+      "external_id": "0000002488-26-000072",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/0000002488-26-000072-index.html",
+      "published_date": "2026-05-05",
+      "first_seen": "2026-12-16T14:22:56.192214+00:00",
+      "last_seen": "2026-12-16T14:22:56.192216+00:00"
+    },
+    {
+      "event_id": "disc-a479389941cc7ac6b7d50eba2df5c02e",
+      "source_id": "sec-klac",
+      "external_id": "0000319201-26-000024",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000024/0000319201-26-000024-index.html",
+      "published_date": "2026-07-28",
+      "first_seen": "2026-12-16T14:23:00.261484+00:00",
+      "last_seen": "2026-12-16T14:23:00.261486+00:00"
+    },
+    {
+      "event_id": "disc-a74d948c8af8b48474147ea738e7bd36",
+      "source_id": "sec-klac",
+      "external_id": "0000319201-26-000006",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000006/0000319201-26-000006-index.html",
+      "published_date": "2026-01-29",
+      "first_seen": "2026-12-16T14:23:00.261710+00:00",
+      "last_seen": "2026-12-16T14:23:00.261711+00:00"
+    },
+    {
+      "event_id": "disc-ad979987a158b34a74ee1768f56a79b8",
+      "source_id": "sec-intc",
+      "external_id": "0000050863-26-000155",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/0000050863-26-000155-index.html",
+      "published_date": "2026-07-23",
+      "first_seen": "2026-12-16T14:22:59.889129+00:00",
+      "last_seen": "2026-12-16T14:22:59.889131+00:00"
+    },
+    {
+      "event_id": "disc-ae16e72a37640b8374971a9bb8d6af62",
+      "source_id": "sec-entg",
+      "external_id": "0001101302-26-000159",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/0001101302-26-000159-index.html",
+      "published_date": "2026-10-29",
+      "first_seen": "2026-12-16T14:22:59.175512+00:00",
+      "last_seen": "2026-12-16T14:22:59.175515+00:00"
+    },
+    {
+      "event_id": "disc-b1c1dd19043328973e962d33545fd5de",
+      "source_id": "sec-amd",
+      "external_id": "0000002488-26-000188",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/0000002488-26-000188-index.html",
+      "published_date": "2026-11-03",
+      "first_seen": "2026-12-16T14:06:09.091192+00:00",
+      "last_seen": "2026-12-16T14:22:56.191814+00:00"
+    },
+    {
+      "event_id": "disc-b90466df6a6c63620573387f1842045e",
+      "source_id": "sec-lrcx",
+      "external_id": "0000707549-26-000052",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/0000707549-26-000052-index.html",
+      "published_date": "2026-10-21",
+      "first_seen": "2026-12-16T14:06:10.538833+00:00",
+      "last_seen": "2026-12-16T14:23:00.543671+00:00"
+    },
+    {
+      "event_id": "disc-bbc4352a94ac7b18486fe9a71a5ac3e6",
+      "source_id": "sec-msft",
+      "external_id": "0001193125-26-027198",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/0001193125-26-027198-index.html",
+      "published_date": "2026-01-28",
+      "first_seen": "2026-12-16T14:23:01.402518+00:00",
+      "last_seen": "2026-12-16T14:23:01.402519+00:00"
+    },
+    {
+      "event_id": "disc-be81c7b2af40ced6591950d52b74f843",
+      "source_id": "sec-klac",
+      "external_id": "0000319201-26-000032",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/0000319201-26-000032-index.html",
+      "published_date": "2026-10-28",
+      "first_seen": "2026-12-16T14:06:10.169199+00:00",
+      "last_seen": "2026-12-16T14:23:00.261198+00:00"
+    },
+    {
+      "event_id": "disc-cd54f072997026bf0447a412547729d0",
+      "source_id": "sec-avgo",
+      "external_id": "0001730168-26-000089",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.html",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-16T14:06:09.460548+00:00",
+      "last_seen": "2026-12-16T14:22:57.148781+00:00"
+    },
+    {
+      "event_id": "disc-d13959a06b673649143bd68f5f871c20",
+      "source_id": "sec-mu",
+      "external_id": "0000723125-26-000018",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/0000723125-26-000018-index.html",
+      "published_date": "2026-09-30",
+      "first_seen": "2026-12-16T14:06:10.912047+00:00",
+      "last_seen": "2026-12-16T14:23:01.707109+00:00"
+    },
+    {
+      "event_id": "disc-dac7d0198adb244e9f709c9014cbefbc",
+      "source_id": "sec-mrvl",
+      "external_id": "0001193125-26-442714",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/0001193125-26-442714-index.html",
+      "published_date": "2026-11-02",
+      "first_seen": "2026-12-16T14:23:01.114562+00:00",
+      "last_seen": "2026-12-16T14:23:01.114564+00:00"
+    },
+    {
+      "event_id": "disc-dfe0cde98945044c9782ff00a8b9f2f0",
+      "source_id": "sec-snps",
+      "external_id": "0001193125-26-491035",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.html",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-16T14:23:02.574074+00:00",
+      "last_seen": "2026-12-16T14:23:02.574078+00:00"
+    },
+    {
+      "event_id": "disc-e5cba6fc737ce9aa94d18da47e148bcd",
+      "source_id": "sec-avgo",
+      "external_id": "0001730168-26-000076",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/0001730168-26-000076-index.html",
+      "published_date": "2026-09-02",
+      "first_seen": "2026-12-16T14:22:57.149065+00:00",
+      "last_seen": "2026-12-16T14:22:57.149067+00:00"
+    },
+    {
+      "event_id": "disc-e8f025144d491c277fa0d4681b6f819e",
+      "source_id": "sec-amzn",
+      "external_id": "0001018724-26-000002",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/0001018724-26-000002-index.html",
+      "published_date": "2026-02-05",
+      "first_seen": "2026-12-16T14:22:56.861481+00:00",
+      "last_seen": "2026-12-16T14:22:56.861482+00:00"
+    },
+    {
+      "event_id": "disc-ea888ccc8b99003bd869a2cafc6ea1ce",
+      "source_id": "sec-entg",
+      "external_id": "0001101302-26-000099",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000099/0001101302-26-000099-index.html",
+      "published_date": "2026-04-30",
+      "first_seen": "2026-12-16T14:22:59.175796+00:00",
+      "last_seen": "2026-12-16T14:22:59.175798+00:00"
+    },
+    {
+      "event_id": "disc-ee39e31fb552ebc85dd546026d56ecd6",
+      "source_id": "sec-googl",
+      "external_id": "0001652044-26-000043",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000043/0001652044-26-000043-index.html",
+      "published_date": "2026-04-29",
+      "first_seen": "2026-12-16T14:22:59.501672+00:00",
+      "last_seen": "2026-12-16T14:22:59.501674+00:00"
+    },
+    {
+      "event_id": "disc-f45149e7bd6019dcfe52c4f53b8955d9",
+      "source_id": "sec-msft",
+      "external_id": "0001193125-26-323632",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323632/0001193125-26-323632-index.html",
+      "published_date": "2026-07-29",
+      "first_seen": "2026-12-16T14:23:01.402340+00:00",
+      "last_seen": "2026-12-16T14:23:01.402342+00:00"
+    },
+    {
+      "event_id": "disc-f5e3fa1a0f4877d98d5d6cbfddd88c7d",
+      "source_id": "sec-amzn",
+      "external_id": "0001018724-26-000012",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/0001018724-26-000012-index.html",
+      "published_date": "2026-04-29",
+      "first_seen": "2026-12-16T14:22:56.861415+00:00",
+      "last_seen": "2026-12-16T14:22:56.861417+00:00"
+    },
+    {
+      "event_id": "disc-f8c0ae7e492890b617280d1b1d54ed5a",
+      "source_id": "sec-amd",
+      "external_id": "0000002488-26-000014",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/0000002488-26-000014-index.html",
+      "published_date": "2026-02-03",
+      "first_seen": "2026-12-16T14:22:56.192286+00:00",
+      "last_seen": "2026-12-16T14:22:56.192288+00:00"
+    },
+    {
+      "event_id": "disc-fc5e3b46da4f1a77c9d985e4b83b388e",
+      "source_id": "sec-amat",
+      "external_id": "0001628280-26-073360",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/0001628280-26-073360-index.html",
+      "published_date": "2026-11-12",
+      "first_seen": "2026-12-16T14:06:08.750541+00:00",
+      "last_seen": "2026-12-16T14:22:55.908395+00:00"
+    },
+    {
+      "event_id": "disc-fcd859bdc5fff122365df80e7604bc1a",
+      "source_id": "sec-nvda",
+      "external_id": "0001045810-26-000088",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.html",
+      "published_date": "2026-11-17",
+      "first_seen": "2026-12-16T14:06:11.256537+00:00",
+      "last_seen": "2026-12-16T14:23:01.989273+00:00"
+    }
+  ],
+  "event_observations": [
+    {
+      "observation_id": "87818bb6ab1d586fb95a98c951ec2e4b173aeb96ed63724f7b50d2389e184988",
+      "event_id": "disc-002b41d9e9b8b56c8c40eb686642ff12",
+      "source_id": "sec-klac",
+      "observed_at": "2026-12-16T14:23:00.261619+00:00",
+      "payload": "{\"company\": \"KLAC\", \"event_date\": \"2026-04-29\", \"event_id\": \"disc-002b41d9e9b8b56c8c40eb686642ff12\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/319201/000031920126000014/0000319201-26-000014-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "10e83d20aaf59804c1eb1a5528f402ffdffc88c7afd83999bf929f0574aeadc8",
+      "event_id": "disc-0252c0babce76fc5acae7d7f800e7565",
+      "source_id": "sec-meta",
+      "observed_at": "2026-12-16T14:23:00.829515+00:00",
+      "payload": "{\"company\": \"META\", \"event_date\": \"2026-07-29\", \"event_id\": \"disc-0252c0babce76fc5acae7d7f800e7565\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1326801/000162828026050596/0001628280-26-050596-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "9f6632371886644ad04918960097557c8220c9f96a5b3aaf90f4b02d6c4d892d",
+      "event_id": "disc-03ea2b357dfddfbfc267129656c4ccbd",
+      "source_id": "sec-mrvl",
+      "observed_at": "2026-12-16T14:23:01.114793+00:00",
+      "payload": "{\"company\": \"MRVL\", \"event_date\": \"2026-03-05\", \"event_id\": \"disc-03ea2b357dfddfbfc267129656c4ccbd\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-03-05\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/0001835632-26-000006-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "a2570c6b5d6393d0a3820bdc0976b28e152d92fe82537458d31e8aab1b877104",
+      "event_id": "disc-05e07a5fa049f8e2537d5bb29d1cbed8",
+      "source_id": "sec-amat",
+      "observed_at": "2026-12-16T14:22:55.909082+00:00",
+      "payload": "{\"company\": \"AMAT\", \"event_date\": \"2026-02-12\", \"event_id\": \"disc-05e07a5fa049f8e2537d5bb29d1cbed8\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-12\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/6951/000162828026007661/0001628280-26-007661-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "c7e00c23ed03e2525d36776cd1a6953a5da3d7117d8330077f9ab681e01e0201",
+      "event_id": "disc-0897d89249e8f03dea357374ff851e28",
+      "source_id": "sec-intc",
+      "observed_at": "2026-12-16T14:22:59.889322+00:00",
+      "payload": "{\"company\": \"INTC\", \"event_date\": \"2026-01-22\", \"event_id\": \"disc-0897d89249e8f03dea357374ff851e28\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-01-22\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/0000050863-26-000009-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "e2d3d788cf56685509683ecd7eda76ad48bcd716275393663c2c3b25aba95607",
+      "event_id": "disc-0e0707f1c7eeff66320e9fc4a6a90fd1",
+      "source_id": "sec-cdns",
+      "observed_at": "2026-12-16T14:22:57.440356+00:00",
+      "payload": "{\"company\": \"CDNS\", \"event_date\": \"2026-04-27\", \"event_id\": \"disc-0e0707f1c7eeff66320e9fc4a6a90fd1\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/813672/000081367226000044/0000813672-26-000044-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "dc5b355d0356c1150e330fd2bebb1928435cdfbb61d785d71442ff87ffff1603",
+      "event_id": "disc-0f8e4175ec4ce516560cb28bbd8700d5",
+      "source_id": "sec-ter",
+      "observed_at": "2026-12-16T14:23:03.006584+00:00",
+      "payload": "{\"company\": \"TER\", \"event_date\": \"2026-04-29\", \"event_id\": \"disc-0f8e4175ec4ce516560cb28bbd8700d5\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/97210/000119312526188706/0001193125-26-188706-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "a5ef025ecd0a96ec76dfcdf1d79f02676aaff1d7c25f79f64cd58292dd3b646d",
+      "event_id": "disc-10941ad32c5cbc3eade9a2f2d1357c2d",
+      "source_id": "sec-amkr",
+      "observed_at": "2026-12-16T14:22:56.565686+00:00",
+      "payload": "{\"company\": \"AMKR\", \"event_date\": \"2026-10-26\", \"event_id\": \"disc-10941ad32c5cbc3eade9a2f2d1357c2d\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-26\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1047127/000104712726000049/0001047127-26-000049-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "e5739d1117c42f6fecec79767949940d645d2a985c31a04968ec99a6ccb0887c",
+      "event_id": "disc-110adaf1b49d7d05d6d94a1e39a15b0c",
+      "source_id": "sec-qcom",
+      "observed_at": "2026-12-16T14:23:02.285850+00:00",
+      "payload": "{\"company\": \"QCOM\", \"event_date\": \"2026-04-29\", \"event_id\": \"disc-110adaf1b49d7d05d6d94a1e39a15b0c\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/804328/000080432826000060/0000804328-26-000060-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "963b5756ece0e6b2c6d67060e3a65f1e1878cf0e3d685ccf52959155502d349a",
+      "event_id": "disc-131758bff51ed8aee78d90d972a694b6",
+      "source_id": "sec-mu",
+      "observed_at": "2026-12-16T14:23:01.707542+00:00",
+      "payload": "{\"company\": \"MU\", \"event_date\": \"2026-03-18\", \"event_id\": \"disc-131758bff51ed8aee78d90d972a694b6\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-03-18\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/723125/000072312526000004/0000723125-26-000004-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "cab701327095ec7b7767b0a5e6724b1f4ebb87917f2310a0253152a30fa364c4",
+      "event_id": "disc-1560148d0f529a91072fe1d126e6b09a",
+      "source_id": "sec-msft",
+      "observed_at": "2026-12-16T14:23:01.402216+00:00",
+      "payload": "{\"company\": \"MSFT\", \"event_date\": \"2026-10-28\", \"event_id\": \"disc-1560148d0f529a91072fe1d126e6b09a\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/0001193125-26-436122-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "3a6c178b4e31b224ca98ca00593e4fac02bb2963f46dca31e33e7a2ebe9ae4fe",
+      "event_id": "disc-1dd3cb7ef17f5198ad9a4375c4f9dbb2",
+      "source_id": "sec-mrvl",
+      "observed_at": "2026-12-16T14:23:01.114663+00:00",
+      "payload": "{\"company\": \"MRVL\", \"event_date\": \"2026-08-27\", \"event_id\": \"disc-1dd3cb7ef17f5198ad9a4375c4f9dbb2\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-08-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/0001835632-26-000022-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "400ffe73e94b9dd53268dbba12228ccd45a827b970787a861cb0e85dc8ac4a15",
+      "event_id": "disc-2279037444a95debb2d008d56a21b44c",
+      "source_id": "sec-mrvl",
+      "observed_at": "2026-12-16T14:23:01.114732+00:00",
+      "payload": "{\"company\": \"MRVL\", \"event_date\": \"2026-05-27\", \"event_id\": \"disc-2279037444a95debb2d008d56a21b44c\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-05-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1835632/000183563226000014/0001835632-26-000014-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "1e408017e8f63a6a3dd3659d03cd89afcf178b3c40981fc9df2fce132153900c",
+      "event_id": "disc-2530b85fe8f382a07e719cf690a2bef9",
+      "source_id": "sec-lrcx",
+      "observed_at": "2026-12-16T14:23:00.544000+00:00",
+      "payload": "{\"company\": \"LRCX\", \"event_date\": \"2026-07-29\", \"event_id\": \"disc-2530b85fe8f382a07e719cf690a2bef9\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/707549/000070754926000033/0000707549-26-000033-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "cc55aefe9b432005f86f40cc9b6fe478fdf7f8aa064a6ce855110569d54c6629",
+      "event_id": "disc-2aeba6cf3816daab7fba6825b1c0f598",
+      "source_id": "sec-amat",
+      "observed_at": "2026-12-16T14:22:55.909008+00:00",
+      "payload": "{\"company\": \"AMAT\", \"event_date\": \"2026-05-14\", \"event_id\": \"disc-2aeba6cf3816daab7fba6825b1c0f598\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-05-14\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/6951/000162828026035071/0001628280-26-035071-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "b8ad973b0d331a9075efb22d633219778274495ace6d2ddbd2b94e73150c1289",
+      "event_id": "disc-2d06809199e512d4c2a8e332bf24c3e9",
+      "source_id": "sec-avgo",
+      "observed_at": "2026-12-16T14:22:57.149259+00:00",
+      "payload": "{\"company\": \"AVGO\", \"event_date\": \"2026-03-04\", \"event_id\": \"disc-2d06809199e512d4c2a8e332bf24c3e9\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-03-04\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/0001730168-26-000011-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "730b81d96b54ee22b75fc717345bdea016a9c4298480ea3cd1498a396ddfc9ac",
+      "event_id": "disc-30e54ff0d1a2b83a1146e4cfeb373792",
+      "source_id": "sec-entg",
+      "observed_at": "2026-12-16T14:22:59.175721+00:00",
+      "payload": "{\"company\": \"ENTG\", \"event_date\": \"2026-08-04\", \"event_id\": \"disc-30e54ff0d1a2b83a1146e4cfeb373792\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-08-04\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/0001101302-26-000146-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "81fb21966338e002d7e270bf3fc4d29c68eaae36765679289839a3f479d1aa65",
+      "event_id": "disc-316a30b809d14d1726e707cc699b9675",
+      "source_id": "sec-msft",
+      "observed_at": "2026-12-16T14:23:01.402458+00:00",
+      "payload": "{\"company\": \"MSFT\", \"event_date\": \"2026-04-29\", \"event_id\": \"disc-316a30b809d14d1726e707cc699b9675\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/789019/000119312526191457/0001193125-26-191457-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "e63e7fdfbf977d0f59030e81c310d0f0e4d35ef2e318a6f03577c6a3afb75662",
+      "event_id": "disc-37cd559e8a7e63441868ebe99f7a2dec",
+      "source_id": "sec-cdns",
+      "observed_at": "2026-12-16T14:22:57.440432+00:00",
+      "payload": "{\"company\": \"CDNS\", \"event_date\": \"2026-02-17\", \"event_id\": \"disc-37cd559e8a7e63441868ebe99f7a2dec\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-17\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/813672/000081367226000013/0000813672-26-000013-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "52a69a281bae74dbdcc437eaf99f2a66a4d647c22b66e1aae41992a3e4f41fc5",
+      "event_id": "disc-3b0659c6c497a9ea24e95104dc9ce43c",
+      "source_id": "sec-entg",
+      "observed_at": "2026-12-16T14:22:59.175879+00:00",
+      "payload": "{\"company\": \"ENTG\", \"event_date\": \"2026-02-10\", \"event_id\": \"disc-3b0659c6c497a9ea24e95104dc9ce43c\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-10\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1101302/000110130226000009/0001101302-26-000009-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "4364fec7257f930960f6a1d79236d0fa0a0b1d0d5dfabea1d06381540611615d",
+      "event_id": "disc-3c57ad6a6042cd53bfa34cddd77be783",
+      "source_id": "sec-avgo",
+      "observed_at": "2026-12-16T14:22:57.149190+00:00",
+      "payload": "{\"company\": \"AVGO\", \"event_date\": \"2026-06-03\", \"event_id\": \"disc-3c57ad6a6042cd53bfa34cddd77be783\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-06-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000051/0001730168-26-000051-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "76d0eb0cf29058945c5c33540bcf0ce57dfe89b022d9a5ccccb404e691c58150",
+      "event_id": "disc-3e42a2524d7f5350d54af17a94cc0a69",
+      "source_id": "sec-qcom",
+      "observed_at": "2026-12-16T14:23:02.285770+00:00",
+      "payload": "{\"company\": \"QCOM\", \"event_date\": \"2026-07-29\", \"event_id\": \"disc-3e42a2524d7f5350d54af17a94cc0a69\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/804328/000080432826000085/0000804328-26-000085-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "a21c88f5a8de35494256b2a62109cd300e31afcf40db7eba56a0ac6b85388108",
+      "event_id": "disc-4124e509b687adbf8bc34dd6c843cc01",
+      "source_id": "sec-ter",
+      "observed_at": "2026-12-16T14:23:03.006701+00:00",
+      "payload": "{\"company\": \"TER\", \"event_date\": \"2026-02-03\", \"event_id\": \"disc-4124e509b687adbf8bc34dd6c843cc01\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/97210/000119312526034348/0001193125-26-034348-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "0ae0d67e1337963e3d58b689f1f44ab6addfdb4fde88bee2edded1146698a9b7",
+      "event_id": "disc-4428f2dc1874329ee86a816f6c77de18",
+      "source_id": "sec-lrcx",
+      "observed_at": "2026-12-16T14:23:00.544199+00:00",
+      "payload": "{\"company\": \"LRCX\", \"event_date\": \"2026-01-28\", \"event_id\": \"disc-4428f2dc1874329ee86a816f6c77de18\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-01-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/707549/000070754926000006/0000707549-26-000006-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "eb8bbed36f7ad7759921ecadbb481a8845167df807266e295e7e50e2fa765e86",
+      "event_id": "disc-4499e7c09f517e648a6117f429715400",
+      "source_id": "sec-snps",
+      "observed_at": "2026-12-16T14:23:02.574228+00:00",
+      "payload": "{\"company\": \"SNPS\", \"event_date\": \"2026-08-26\", \"event_id\": \"disc-4499e7c09f517e648a6117f429715400\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-08-26\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/883241/000119312526368620/0001193125-26-368620-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "3dc00f0343b8ea496d5010eb3ec79437dfa0896b26e031dfa19f304cf12156c1",
+      "event_id": "disc-47b85b54177e137276d3efad7735a815",
+      "source_id": "sec-amkr",
+      "observed_at": "2026-12-16T14:22:56.565831+00:00",
+      "payload": "{\"company\": \"AMKR\", \"event_date\": \"2026-07-27\", \"event_id\": \"disc-47b85b54177e137276d3efad7735a815\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1047127/000104712726000043/0001047127-26-000043-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "ae6faddca353f16a1e2c0168d29f524270e7a876d7658269b14bea813aafd389",
+      "event_id": "disc-4c5c5406348aedd511ab9cc911657c6d",
+      "source_id": "sec-qcom",
+      "observed_at": "2026-12-16T14:23:02.285940+00:00",
+      "payload": "{\"company\": \"QCOM\", \"event_date\": \"2026-02-04\", \"event_id\": \"disc-4c5c5406348aedd511ab9cc911657c6d\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-04\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/804328/000080432826000016/0000804328-26-000016-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "442522c7e2e41f41d4c3d4d5df26110bbb9a87cc80fc3f30614b1c4989f34050",
+      "event_id": "disc-4f287207c580736eaf01dfb72bd1a21e",
+      "source_id": "sec-ter",
+      "observed_at": "2026-12-16T14:23:03.006504+00:00",
+      "payload": "{\"company\": \"TER\", \"event_date\": \"2026-07-29\", \"event_id\": \"disc-4f287207c580736eaf01dfb72bd1a21e\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/97210/000119312526321933/0001193125-26-321933-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "7e92e4605e210f3a08d46f794bdcbff59c57209c3f4d323941743c277d0afe06",
+      "event_id": "disc-5106bf9b5487c6aab4f60ddc7a16d4bb",
+      "source_id": "sec-amd",
+      "observed_at": "2026-12-16T14:22:56.192118+00:00",
+      "payload": "{\"company\": \"AMD\", \"event_date\": \"2026-08-04\", \"event_id\": \"disc-5106bf9b5487c6aab4f60ddc7a16d4bb\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-08-04\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/0000002488-26-000121-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "2ae4ecfaa9d7b4c306c0b06a6a50d0a51b06e0403244250addd43e2f39851a00",
+      "event_id": "disc-518eeacad6e69bb6f3f3271182684566",
+      "source_id": "sec-googl",
+      "observed_at": "2026-12-16T14:22:59.501585+00:00",
+      "payload": "{\"company\": \"GOOGL\", \"event_date\": \"2026-07-22\", \"event_id\": \"disc-518eeacad6e69bb6f3f3271182684566\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-22\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/0001652044-26-000066-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "b8c8eee0e288af6e88f9161eef9928ddfd1bc42a9d75d42c99b708fdf8c62a0c",
+      "event_id": "disc-51f53911b56b3c41af301c18d914e1ad",
+      "source_id": "sec-mu",
+      "observed_at": "2026-12-16T14:23:01.707420+00:00",
+      "payload": "{\"company\": \"MU\", \"event_date\": \"2026-06-24\", \"event_id\": \"disc-51f53911b56b3c41af301c18d914e1ad\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-06-24\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/0000723125-26-000013-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "389492cf363bb71d3c5b3d626b68b073359029449f9bde0f520bebae28181c70",
+      "event_id": "disc-52f3a59bdd0460c80482503189c2db76",
+      "source_id": "sec-amzn",
+      "observed_at": "2026-12-16T14:22:56.861346+00:00",
+      "payload": "{\"company\": \"AMZN\", \"event_date\": \"2026-07-30\", \"event_id\": \"disc-52f3a59bdd0460c80482503189c2db76\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-30\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/0001018724-26-000024-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "bf79fba2efc4721413abb5ba6da95f0fdc6eb535716c8c8bcac8f965a6594c84",
+      "event_id": "disc-54a01577074001b914d71aecc88b2e44",
+      "source_id": "sec-meta",
+      "observed_at": "2026-12-16T14:23:00.829707+00:00",
+      "payload": "{\"company\": \"META\", \"event_date\": \"2026-01-28\", \"event_id\": \"disc-54a01577074001b914d71aecc88b2e44\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-01-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1326801/000162828026003832/0001628280-26-003832-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "d9d3355dbb9069adc9f3133890662e6755800ad888c13402243f4664668718e1",
+      "event_id": "disc-5978a7ba209fc0ff01af38e6fc9542b3",
+      "source_id": "sec-amkr",
+      "observed_at": "2026-12-16T14:22:56.565909+00:00",
+      "payload": "{\"company\": \"AMKR\", \"event_date\": \"2026-04-27\", \"event_id\": \"disc-5978a7ba209fc0ff01af38e6fc9542b3\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1047127/000104712726000017/0001047127-26-000017-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "39945368e5036999841d011740366aaff79abf9ca7fe1a763517b165fbd755c1",
+      "event_id": "disc-5a89c047aa779a5720ce8d090c622400",
+      "source_id": "sec-snps",
+      "observed_at": "2026-12-16T14:23:02.574412+00:00",
+      "payload": "{\"company\": \"SNPS\", \"event_date\": \"2026-02-25\", \"event_id\": \"disc-5a89c047aa779a5720ce8d090c622400\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-25\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/883241/000119312526071601/0001193125-26-071601-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "74da2fa0980abe20f62aac62d8cafc8289dc68aa3bf048031bb2dc12d3872ac8",
+      "event_id": "disc-5b24b4785b0c085329e6a14a4b1bfdc5",
+      "source_id": "sec-meta",
+      "observed_at": "2026-12-16T14:23:00.829609+00:00",
+      "payload": "{\"company\": \"META\", \"event_date\": \"2026-04-29\", \"event_id\": \"disc-5b24b4785b0c085329e6a14a4b1bfdc5\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1326801/000162828026028364/0001628280-26-028364-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "db055be4883bcf880da4a8278eac164d7c16054dbc3ce88ff06a3d9cfb1fb896",
+      "event_id": "disc-5e51db998148b34871cbc2b0f3e4960f",
+      "source_id": "sec-nvda",
+      "observed_at": "2026-12-16T14:23:01.989794+00:00",
+      "payload": "{\"company\": \"NVDA\", \"event_date\": \"2026-02-25\", \"event_id\": \"disc-5e51db998148b34871cbc2b0f3e4960f\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-25\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/0001045810-26-000019-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "cdec80e477656202a8751ffcc3343b874b8c8a823e8565a12e9004822bc69d7d",
+      "event_id": "disc-5edc8643266f4a3cf05b8bbc74d10188",
+      "source_id": "sec-intc",
+      "observed_at": "2026-12-16T14:22:59.889254+00:00",
+      "payload": "{\"company\": \"INTC\", \"event_date\": \"2026-04-23\", \"event_id\": \"disc-5edc8643266f4a3cf05b8bbc74d10188\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-23\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000077/0000050863-26-000077-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "4127f533eb47700d4d6931c940452bf5439573d5cb0ab5acba9cdf626e4dba60",
+      "event_id": "disc-60a04281b6eb94abdec362426b70f0f9",
+      "source_id": "sec-googl",
+      "observed_at": "2026-12-16T14:22:59.501456+00:00",
+      "payload": "{\"company\": \"GOOGL\", \"event_date\": \"2026-10-28\", \"event_id\": \"disc-60a04281b6eb94abdec362426b70f0f9\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/0001652044-26-000080-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "2cbe2eb4f1e5e9e5e1ce8aaa15d17b7d03abe949df7730655359b41eeaad14f7",
+      "event_id": "disc-67c6c5dcf2b84746ba474919022935f0",
+      "source_id": "sec-amzn",
+      "observed_at": "2026-12-16T14:22:56.861213+00:00",
+      "payload": "{\"company\": \"AMZN\", \"event_date\": \"2026-10-29\", \"event_id\": \"disc-67c6c5dcf2b84746ba474919022935f0\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/0001018724-26-000038-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "1416089401c598a5e9cc8880e3e721913a37eb9e41218cee591c48746816c808",
+      "event_id": "disc-6b77a2ba3b6793e54361bd97d073793b",
+      "source_id": "sec-mrvl",
+      "observed_at": "2026-12-16T14:23:01.114445+00:00",
+      "payload": "{\"company\": \"MRVL\", \"event_date\": \"2026-12-01\", \"event_id\": \"disc-6b77a2ba3b6793e54361bd97d073793b\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-12-01\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "abdb202f54466f099ded5823f93cfe44065d6b496d2e42472d821006b2d39d5d",
+      "event_id": "disc-6f70f31c98d67ae995c01ee0848bba96",
+      "source_id": "sec-lrcx",
+      "observed_at": "2026-12-16T14:23:00.544113+00:00",
+      "payload": "{\"company\": \"LRCX\", \"event_date\": \"2026-04-22\", \"event_id\": \"disc-6f70f31c98d67ae995c01ee0848bba96\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-22\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/707549/000070754926000020/0000707549-26-000020-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "d00d107bb0931a52e21869b52c9ac461b6dc0ec11fa3e0571ba27599d97eebd1",
+      "event_id": "disc-6fa577d16a7ddcd53c0c9fdb09d6b48c",
+      "source_id": "sec-amkr",
+      "observed_at": "2026-12-16T14:22:56.565975+00:00",
+      "payload": "{\"company\": \"AMKR\", \"event_date\": \"2026-02-09\", \"event_id\": \"disc-6fa577d16a7ddcd53c0c9fdb09d6b48c\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-09\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1047127/000104712726000007/0001047127-26-000007-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "01ad98ca4e112068ebb33704f53ec7f254eb633ea828664f0b69cdd81f8eb252",
+      "event_id": "disc-7255b275ceba1872efaa837759cc6f7c",
+      "source_id": "sec-snps",
+      "observed_at": "2026-12-16T14:23:02.574307+00:00",
+      "payload": "{\"company\": \"SNPS\", \"event_date\": \"2026-05-27\", \"event_id\": \"disc-7255b275ceba1872efaa837759cc6f7c\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-05-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/883241/000119312526241911/0001193125-26-241911-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "aef3dae7a5556e997390def3246913c04e90c5c10979cd70d94dbcfb38eab2aa",
+      "event_id": "disc-72b9e331e619fff0331fcbafae768660",
+      "source_id": "sec-cdns",
+      "observed_at": "2026-12-16T14:22:57.440281+00:00",
+      "payload": "{\"company\": \"CDNS\", \"event_date\": \"2026-07-27\", \"event_id\": \"disc-72b9e331e619fff0331fcbafae768660\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-27\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/0000813672-26-000089-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "b92b21e071115db39e3d5e63855ba46d44c307ed003399dc0c0ddada25a9983c",
+      "event_id": "disc-7d1fcadfdfe59072dfcd9707a4a7b8fa",
+      "source_id": "sec-googl",
+      "observed_at": "2026-12-16T14:22:59.501770+00:00",
+      "payload": "{\"company\": \"GOOGL\", \"event_date\": \"2026-02-04\", \"event_id\": \"disc-7d1fcadfdfe59072dfcd9707a4a7b8fa\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-04\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/0001652044-26-000012-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "7ac66de27310014fff473231b9dce63b3ec9d263fcf977c89d1142e79e0c9f9c",
+      "event_id": "disc-841b4091032c80f1835d66df8946b87d",
+      "source_id": "sec-meta",
+      "observed_at": "2026-12-16T14:23:00.829392+00:00",
+      "payload": "{\"company\": \"META\", \"event_date\": \"2026-10-21\", \"event_id\": \"disc-841b4091032c80f1835d66df8946b87d\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-21\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/0001628280-26-066700-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "9817a6d63624b4a8f02b535c7ff89fcaeaacade5848f89a9e215c4aaf2740287",
+      "event_id": "disc-845258bf6ef02738d430d27a397606e5",
+      "source_id": "sec-cdns",
+      "observed_at": "2026-12-16T14:22:57.440157+00:00",
+      "payload": "{\"company\": \"CDNS\", \"event_date\": \"2026-10-26\", \"event_id\": \"disc-845258bf6ef02738d430d27a397606e5\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-26\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/0000813672-26-000116-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "304a5356203b5dd9842d7b9cc696eadfc633e6d8557f36d07b36e1e94055ad0a",
+      "event_id": "disc-88e92be83c756addcb6d1a94a7391d0f",
+      "source_id": "sec-qcom",
+      "observed_at": "2026-12-16T14:23:02.285593+00:00",
+      "payload": "{\"company\": \"QCOM\", \"event_date\": \"2026-11-04\", \"event_id\": \"disc-88e92be83c756addcb6d1a94a7391d0f\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-11-04\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/0000804328-26-000127-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "2b1575b5e54a48057d7ae294d127d81d2ce85e0b8297da9bead348f1143b79c0",
+      "event_id": "disc-93a1cbbd88aa34097421f8118f7472cc",
+      "source_id": "sec-intc",
+      "observed_at": "2026-12-16T14:06:09.827230+00:00",
+      "payload": "{\"company\": \"INTC\", \"event_date\": \"2026-10-29\", \"event_id\": \"disc-93a1cbbd88aa34097421f8118f7472cc\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/0000050863-26-000188-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "ed8e1be307c5bbb8653efc96d90cdf91b8ea4e2e9f4355fe1a4a1047e9c20b2f",
+      "event_id": "disc-977f76ab2e6af7cbcb0b1df877a70805",
+      "source_id": "sec-amat",
+      "observed_at": "2026-12-16T14:22:55.908891+00:00",
+      "payload": "{\"company\": \"AMAT\", \"event_date\": \"2026-08-13\", \"event_id\": \"disc-977f76ab2e6af7cbcb0b1df877a70805\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-08-13\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/0001628280-26-056699-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "58d309dfaeebb2a23438b2640b21189afefee6133c2c72a91aa28fa356d2e9a9",
+      "event_id": "disc-9787e0d04cb6a216c3e569a4d1bcafc4",
+      "source_id": "sec-nvda",
+      "observed_at": "2026-12-16T14:23:01.989596+00:00",
+      "payload": "{\"company\": \"NVDA\", \"event_date\": \"2026-08-26\", \"event_id\": \"disc-9787e0d04cb6a216c3e569a4d1bcafc4\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-08-26\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/0001045810-26-000073-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "413345400113db83473e71677f9f5207a7a19d19a74bb917b390955832b3eda8",
+      "event_id": "disc-9c8d024de8a465f908a2bf5ba35e8ed7",
+      "source_id": "sec-nvda",
+      "observed_at": "2026-12-16T14:23:01.989720+00:00",
+      "payload": "{\"company\": \"NVDA\", \"event_date\": \"2026-05-20\", \"event_id\": \"disc-9c8d024de8a465f908a2bf5ba35e8ed7\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-05-20\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/0001045810-26-000051-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "66c177b9d68fe93854c947bb05ab502f0bc8f8ddcf2b065221a3c5b4985a967a",
+      "event_id": "disc-9da71923211066da063dd03722976737",
+      "source_id": "sec-ter",
+      "observed_at": "2026-12-16T14:23:03.006374+00:00",
+      "payload": "{\"company\": \"TER\", \"event_date\": \"2026-10-28\", \"event_id\": \"disc-9da71923211066da063dd03722976737\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/97210/000119312526434981/0001193125-26-434981-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "c01faa9f9d360efa66784fab38cfd563897dda5260fd4507d07447d478f9df86",
+      "event_id": "disc-a040b9586583639f337da886193811fb",
+      "source_id": "sec-amd",
+      "observed_at": "2026-12-16T14:22:56.192222+00:00",
+      "payload": "{\"company\": \"AMD\", \"event_date\": \"2026-05-05\", \"event_id\": \"disc-a040b9586583639f337da886193811fb\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-05-05\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/0000002488-26-000072-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "c240d7fdee985838f78b704553b25832e7ee6d55812d70693b6261162d872a9a",
+      "event_id": "disc-a479389941cc7ac6b7d50eba2df5c02e",
+      "source_id": "sec-klac",
+      "observed_at": "2026-12-16T14:23:00.261508+00:00",
+      "payload": "{\"company\": \"KLAC\", \"event_date\": \"2026-07-28\", \"event_id\": \"disc-a479389941cc7ac6b7d50eba2df5c02e\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/319201/000031920126000024/0000319201-26-000024-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "31b9c46bc6a2731563459e48ca02d1c007430064c5aed6ee4d9f0aa712bbdac0",
+      "event_id": "disc-a74d948c8af8b48474147ea738e7bd36",
+      "source_id": "sec-klac",
+      "observed_at": "2026-12-16T14:23:00.261717+00:00",
+      "payload": "{\"company\": \"KLAC\", \"event_date\": \"2026-01-29\", \"event_id\": \"disc-a74d948c8af8b48474147ea738e7bd36\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-01-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/319201/000031920126000006/0000319201-26-000006-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "6403f2b4761b8a3eaea508a78df33a7a1db198db1464520d5e783273718ade5e",
+      "event_id": "disc-ad979987a158b34a74ee1768f56a79b8",
+      "source_id": "sec-intc",
+      "observed_at": "2026-12-16T14:22:59.889153+00:00",
+      "payload": "{\"company\": \"INTC\", \"event_date\": \"2026-07-23\", \"event_id\": \"disc-ad979987a158b34a74ee1768f56a79b8\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-23\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/0000050863-26-000155-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "9ea7a8d80b22a93b461af385125938e9b8f7fdf4eab4703e920fb8d2a487afc6",
+      "event_id": "disc-ae16e72a37640b8374971a9bb8d6af62",
+      "source_id": "sec-entg",
+      "observed_at": "2026-12-16T14:22:59.175541+00:00",
+      "payload": "{\"company\": \"ENTG\", \"event_date\": \"2026-10-29\", \"event_id\": \"disc-ae16e72a37640b8374971a9bb8d6af62\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/0001101302-26-000159-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "2ce759990bbb7ba0d7bb8b8c3f7999b4495814f51206da96490da737e7b0b602",
+      "event_id": "disc-b1c1dd19043328973e962d33545fd5de",
+      "source_id": "sec-amd",
+      "observed_at": "2026-12-16T14:06:09.091220+00:00",
+      "payload": "{\"company\": \"AMD\", \"event_date\": \"2026-11-03\", \"event_id\": \"disc-b1c1dd19043328973e962d33545fd5de\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-11-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/0000002488-26-000188-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "c5316278ad18393dbbafb3e28d5ba2f27b4b1727bbb2294536a5cec94f46722d",
+      "event_id": "disc-b90466df6a6c63620573387f1842045e",
+      "source_id": "sec-lrcx",
+      "observed_at": "2026-12-16T14:06:10.538857+00:00",
+      "payload": "{\"company\": \"LRCX\", \"event_date\": \"2026-10-21\", \"event_id\": \"disc-b90466df6a6c63620573387f1842045e\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-21\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/0000707549-26-000052-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "81c37606a3a80b3a03464ac40a3676236f845b2433370522ee425a0c9ed01315",
+      "event_id": "disc-bbc4352a94ac7b18486fe9a71a5ac3e6",
+      "source_id": "sec-msft",
+      "observed_at": "2026-12-16T14:23:01.402524+00:00",
+      "payload": "{\"company\": \"MSFT\", \"event_date\": \"2026-01-28\", \"event_id\": \"disc-bbc4352a94ac7b18486fe9a71a5ac3e6\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-01-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/0001193125-26-027198-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "9b2b36c58e78a7628129ac3955da8c54ce0f440d74aeaf8d26e933b8cfd2831f",
+      "event_id": "disc-be81c7b2af40ced6591950d52b74f843",
+      "source_id": "sec-klac",
+      "observed_at": "2026-12-16T14:06:10.169227+00:00",
+      "payload": "{\"company\": \"KLAC\", \"event_date\": \"2026-10-28\", \"event_id\": \"disc-be81c7b2af40ced6591950d52b74f843\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-10-28\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/0000319201-26-000032-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "479a4c1c3dddd2acc5a16c3b3c9d8c402456133c4de3413dec96162c9a52251f",
+      "event_id": "disc-cd54f072997026bf0447a412547729d0",
+      "source_id": "sec-avgo",
+      "observed_at": "2026-12-16T14:06:09.460573+00:00",
+      "payload": "{\"company\": \"AVGO\", \"event_date\": \"2026-12-09\", \"event_id\": \"disc-cd54f072997026bf0447a412547729d0\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-12-09\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "838a315509941d970712a1468b406c44572930c1cf8ae0aa08e4b774bed3d287",
+      "event_id": "disc-d13959a06b673649143bd68f5f871c20",
+      "source_id": "sec-mu",
+      "observed_at": "2026-12-16T14:06:10.912073+00:00",
+      "payload": "{\"company\": \"MU\", \"event_date\": \"2026-09-30\", \"event_id\": \"disc-d13959a06b673649143bd68f5f871c20\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-09-30\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/0000723125-26-000018-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "0a8416c8cb28106a4debb0a164890695233513b10ac47cd2d815ba141a40eda2",
+      "event_id": "disc-dac7d0198adb244e9f709c9014cbefbc",
+      "source_id": "sec-mrvl",
+      "observed_at": "2026-12-16T14:23:01.114570+00:00",
+      "payload": "{\"company\": \"MRVL\", \"event_date\": \"2026-11-02\", \"event_id\": \"disc-dac7d0198adb244e9f709c9014cbefbc\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-11-02\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/0001193125-26-442714-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "882758c69a0d489a1d2f403a795a8ad48666e45ab4ffd3ac155804fd64364109",
+      "event_id": "disc-dfe0cde98945044c9782ff00a8b9f2f0",
+      "source_id": "sec-snps",
+      "observed_at": "2026-12-16T14:23:02.574103+00:00",
+      "payload": "{\"company\": \"SNPS\", \"event_date\": \"2026-12-08\", \"event_id\": \"disc-dfe0cde98945044c9782ff00a8b9f2f0\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-12-08\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "fd186cf5b34395417fa343e580d7156f9e0166701206bf8b4a29422523580b3c",
+      "event_id": "disc-e5cba6fc737ce9aa94d18da47e148bcd",
+      "source_id": "sec-avgo",
+      "observed_at": "2026-12-16T14:22:57.149088+00:00",
+      "payload": "{\"company\": \"AVGO\", \"event_date\": \"2026-09-02\", \"event_id\": \"disc-e5cba6fc737ce9aa94d18da47e148bcd\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-09-02\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/0001730168-26-000076-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "6507769a72dd580b44d1a34438901b374339d94de25c8afc849ba3dee6f951ed",
+      "event_id": "disc-e8f025144d491c277fa0d4681b6f819e",
+      "source_id": "sec-amzn",
+      "observed_at": "2026-12-16T14:22:56.861487+00:00",
+      "payload": "{\"company\": \"AMZN\", \"event_date\": \"2026-02-05\", \"event_id\": \"disc-e8f025144d491c277fa0d4681b6f819e\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-05\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/0001018724-26-000002-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "2b0eadea48ea4bcc64e6527a4c42f770e1f7900bb7fcb789a68103b152e8eda9",
+      "event_id": "disc-ea888ccc8b99003bd869a2cafc6ea1ce",
+      "source_id": "sec-entg",
+      "observed_at": "2026-12-16T14:22:59.175803+00:00",
+      "payload": "{\"company\": \"ENTG\", \"event_date\": \"2026-04-30\", \"event_id\": \"disc-ea888ccc8b99003bd869a2cafc6ea1ce\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-30\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1101302/000110130226000099/0001101302-26-000099-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "78ee18cd7dde82b8e8fe48b769621080f4bd84242b2241c3320c9a051d9de5bd",
+      "event_id": "disc-ee39e31fb552ebc85dd546026d56ecd6",
+      "source_id": "sec-googl",
+      "observed_at": "2026-12-16T14:22:59.501679+00:00",
+      "payload": "{\"company\": \"GOOGL\", \"event_date\": \"2026-04-29\", \"event_id\": \"disc-ee39e31fb552ebc85dd546026d56ecd6\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000043/0001652044-26-000043-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "49df6ebf8650e09ce236f092841e02afe69ecbfeb73753b002fde95909cb5d73",
+      "event_id": "disc-f45149e7bd6019dcfe52c4f53b8955d9",
+      "source_id": "sec-msft",
+      "observed_at": "2026-12-16T14:23:01.402348+00:00",
+      "payload": "{\"company\": \"MSFT\", \"event_date\": \"2026-07-29\", \"event_id\": \"disc-f45149e7bd6019dcfe52c4f53b8955d9\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-07-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/789019/000119312526323632/0001193125-26-323632-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "f38f16d8db2d640f8dfb88f9c60be0804d54da812acebd8b86a2d33e56c75d2d",
+      "event_id": "disc-f5e3fa1a0f4877d98d5d6cbfddd88c7d",
+      "source_id": "sec-amzn",
+      "observed_at": "2026-12-16T14:22:56.861422+00:00",
+      "payload": "{\"company\": \"AMZN\", \"event_date\": \"2026-04-29\", \"event_id\": \"disc-f5e3fa1a0f4877d98d5d6cbfddd88c7d\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-04-29\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/0001018724-26-000012-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "cda9db10ee9254dec29c11c1e3c38a1562372de1e98ba10992aa1490ae787ba7",
+      "event_id": "disc-f8c0ae7e492890b617280d1b1d54ed5a",
+      "source_id": "sec-amd",
+      "observed_at": "2026-12-16T14:22:56.192292+00:00",
+      "payload": "{\"company\": \"AMD\", \"event_date\": \"2026-02-03\", \"event_id\": \"disc-f8c0ae7e492890b617280d1b1d54ed5a\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-02-03\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/0000002488-26-000014-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "9e657c5428e0adccf4072fd642c40011e3101b7f0834a5ae3053c269a92935d2",
+      "event_id": "disc-fc5e3b46da4f1a77c9d985e4b83b388e",
+      "source_id": "sec-amat",
+      "observed_at": "2026-12-16T14:06:08.750616+00:00",
+      "payload": "{\"company\": \"AMAT\", \"event_date\": \"2026-11-12\", \"event_id\": \"disc-fc5e3b46da4f1a77c9d985e4b83b388e\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-11-12\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/0001628280-26-073360-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    },
+    {
+      "observation_id": "fbe4ad95713bb2e2d638e3003dc9d1929c97fd1e4ee9521ed7919b7f3f1c928a",
+      "event_id": "disc-fcd859bdc5fff122365df80e7604bc1a",
+      "source_id": "sec-nvda",
+      "observed_at": "2026-12-16T14:06:11.256562+00:00",
+      "payload": "{\"company\": \"NVDA\", \"event_date\": \"2026-11-17\", \"event_id\": \"disc-fcd859bdc5fff122365df80e7604bc1a\", \"event_type\": \"earnings_disclosure\", \"fiscal_period\": \"\", \"is_demo\": 0, \"published_date\": \"2026-11-17\", \"source_url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.html\", \"status\": \"completed\", \"title\": \"Form 8-K \\u2014 Item 2.02 results disclosure\"}"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "document_id": "444d7179e4c9e092820be0c98381db7a5d6a9dcc5585020e7ff5e0889f8b6cf6",
+    "method": "local_text",
+    "completeness": "unknown",
+    "word_count": 31,
+    "labeled_words": 31,
+    "qa_words": 0,
+    "quality_flags": "[\"short_transcript\", \"qa_not_identified\"]",
+    "assessed_at": "2026-12-16T13:30:48.776396+00:00",
+    "event_id": "demo-equipment-2026q3",
+    "company": "DEMO_EQUIPMENT",
+    "is_demo": 1
+  },
+  {
+    "document_id": "195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697",
+    "method": "local_text",
+    "completeness": "unknown",
+    "word_count": 27,
+    "labeled_words": 27,
+    "qa_words": 0,
+    "quality_flags": "[\"short_transcript\", \"qa_not_identified\"]",
+    "assessed_at": "2026-12-16T13:30:48.761392+00:00",
+    "event_id": "demo-memory-2026q2",
+    "company": "DEMO_MEMORY",
+    "is_demo": 1
+  },
+  {
+    "document_id": "46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f",
+    "method": "local_text",
+    "completeness": "unknown",
+    "word_count": 42,
+    "labeled_words": 42,
+    "qa_words": 16,
+    "quality_flags": "[\"short_transcript\"]",
+    "assessed_at": "2026-12-16T13:30:48.769535+00:00",
+    "event_id": "demo-memory-2026q3",
+    "company": "DEMO_MEMORY",
+    "is_demo": 1
+  }
+]

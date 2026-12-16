@@ -1,0 +1,4 @@
+document_id,method,completeness,word_count,labeled_words,qa_words,quality_flags,assessed_at,event_id,company,is_demo
+444d7179e4c9e092820be0c98381db7a5d6a9dcc5585020e7ff5e0889f8b6cf6,local_text,unknown,31,31,0,"[""short_transcript"", ""qa_not_identified""]",2026-12-16T13:30:48.776396+00:00,demo-equipment-2026q3,DEMO_EQUIPMENT,1
+195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697,local_text,unknown,27,27,0,"[""short_transcript"", ""qa_not_identified""]",2026-12-16T13:30:48.761392+00:00,demo-memory-2026q2,DEMO_MEMORY,1
+46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,local_text,unknown,42,42,16,"[""short_transcript""]",2026-12-16T13:30:48.769535+00:00,demo-memory-2026q3,DEMO_MEMORY,1

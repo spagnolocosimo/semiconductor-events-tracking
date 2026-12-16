@@ -1,0 +1,17 @@
+event_id,company,event_date,is_demo,source_url,document_id,signal,line_no,speaker,role,section,stance
+demo-memory-2026q2,DEMO_MEMORY,2026-07-20,1,https://example.com/demo-memory/q2,195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697,commercialization,2,Synthetic executive,ceo,prepared,candidate
+demo-memory-2026q2,DEMO_MEMORY,2026-07-20,1,https://example.com/demo-memory/q2,195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697,demand_weakness,2,Synthetic executive,ceo,prepared,candidate
+demo-memory-2026q2,DEMO_MEMORY,2026-07-20,1,https://example.com/demo-memory/q2,195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697,inventory_normalization,2,Synthetic executive,ceo,prepared,candidate
+demo-memory-2026q2,DEMO_MEMORY,2026-07-20,1,https://example.com/demo-memory/q2,195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697,capex_decrease,4,Synthetic finance officer,cfo,prepared,conditional_or_forward
+demo-memory-2026q2,DEMO_MEMORY,2026-07-20,1,https://example.com/demo-memory/q2,195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697,pricing_pressure,4,Synthetic finance officer,cfo,prepared,candidate
+demo-memory-2026q3,DEMO_MEMORY,2026-10-20,1,https://example.com/demo-memory/q3,46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,capacity_expansion,2,Synthetic executive,ceo,prepared,candidate
+demo-memory-2026q3,DEMO_MEMORY,2026-10-20,1,https://example.com/demo-memory/q3,46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,demand_expansion,2,Synthetic executive,ceo,prepared,candidate
+demo-memory-2026q3,DEMO_MEMORY,2026-10-20,1,https://example.com/demo-memory/q3,46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,supply_constraint,2,Synthetic executive,ceo,prepared,candidate
+demo-memory-2026q3,DEMO_MEMORY,2026-10-20,1,https://example.com/demo-memory/q3,46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,capex_increase,4,Synthetic finance officer,cfo,prepared,conditional_or_forward
+demo-memory-2026q3,DEMO_MEMORY,2026-10-20,1,https://example.com/demo-memory/q3,46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,execution_risk,6,Synthetic analyst,analyst,qa,question
+demo-memory-2026q3,DEMO_MEMORY,2026-10-20,1,https://example.com/demo-memory/q3,46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,commercialization,8,Synthetic executive,ceo,qa,negation_review
+demo-memory-2026q3,DEMO_MEMORY,2026-10-20,1,https://example.com/demo-memory/q3,46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,execution_risk,8,Synthetic executive,ceo,qa,negation_review
+demo-equipment-2026q3,DEMO_EQUIPMENT,2026-10-21,1,https://example.com/demo-equipment/q3,444d7179e4c9e092820be0c98381db7a5d6a9dcc5585020e7ff5e0889f8b6cf6,commercialization,2,Synthetic executive,ceo,prepared,candidate
+demo-equipment-2026q3,DEMO_EQUIPMENT,2026-10-21,1,https://example.com/demo-equipment/q3,444d7179e4c9e092820be0c98381db7a5d6a9dcc5585020e7ff5e0889f8b6cf6,demand_expansion,2,Synthetic executive,ceo,prepared,candidate
+demo-equipment-2026q3,DEMO_EQUIPMENT,2026-10-21,1,https://example.com/demo-equipment/q3,444d7179e4c9e092820be0c98381db7a5d6a9dcc5585020e7ff5e0889f8b6cf6,capex_increase,4,Synthetic finance officer,cfo,prepared,conditional_or_forward
+demo-equipment-2026q3,DEMO_EQUIPMENT,2026-10-21,1,https://example.com/demo-equipment/q3,444d7179e4c9e092820be0c98381db7a5d6a9dcc5585020e7ff5e0889f8b6cf6,pricing_pressure,4,Synthetic finance officer,cfo,prepared,candidate

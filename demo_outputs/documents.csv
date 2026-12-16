@@ -1,0 +1,4 @@
+document_id,event_id,source_url,published_date,acquired_at,rights,language,content_hash,revision,is_demo
+444d7179e4c9e092820be0c98381db7a5d6a9dcc5585020e7ff5e0889f8b6cf6,demo-equipment-2026q3,https://example.com/demo-equipment/q3,2026-10-21,2026-12-16T13:30:48.775531+00:00,demo,en,50fa282ebc31e67ce35130728ab2b30dbfbfc632c23fee603178ddb8cbd0942e,1,1
+195cd8f82362d894e4692261b17de189e9ad8a8f3a8f654477597d01f38d2697,demo-memory-2026q2,https://example.com/demo-memory/q2,2026-07-20,2026-12-16T13:30:48.756986+00:00,demo,en,3219c3e6262d57ee9d81c085dc84cb770b1beb7f3cb53f35ab52f583fa60fa61,1,1
+46d1c7ce698f4afc2f23cad3a53c331956d5d08a3f75cf78d08e81085122248f,demo-memory-2026q3,https://example.com/demo-memory/q3,2026-10-20,2026-12-16T13:30:48.767509+00:00,demo,en,1d9bae7baf8e2e501f947752fe41e96189e8438d778b0ddc5f0037bfb6c159aa,1,1

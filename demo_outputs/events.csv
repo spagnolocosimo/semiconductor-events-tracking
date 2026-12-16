@@ -1,0 +1,4 @@
+event_id,company,event_type,event_date,fiscal_period,title,source_url,status,is_demo,updated_at
+demo-memory-2026q2,DEMO_MEMORY,earnings,2026-07-20,2026Q2,Synthetic memory earnings,https://example.com/demo-memory,completed,1,2026-12-16T13:30:46.338659+00:00
+demo-memory-2026q3,DEMO_MEMORY,earnings,2026-10-20,2026Q3,Synthetic memory earnings,https://example.com/demo-memory,completed,1,2026-12-16T13:30:46.338820+00:00
+demo-equipment-2026q3,DEMO_EQUIPMENT,earnings,2026-10-21,2026Q3,Synthetic equipment earnings,https://example.com/demo-equipment,completed,1,2026-12-16T13:30:46.338848+00:00

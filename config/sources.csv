@@ -1,0 +1,11 @@
+source_id,company,provider,locator,enabled
+sec-nvda,NVDA,sec,1045810,1
+sec-amd,AMD,sec,2488,1
+sec-avgo,AVGO,sec,1730168,1
+sec-intc,INTC,sec,50863,1
+sec-mu,MU,sec,723125,1
+sec-amat,AMAT,sec,6951,1
+sec-lrcx,LRCX,sec,707549,1
+sec-klac,KLAC,sec,319201,1
+calendar-demo,DEMO,calendar_csv,examples/calendar.csv,0
+rss-nvda,NVDA,rss,https://investor.nvidia.com/rss/event.aspx,1

@@ -1,0 +1,35 @@
+company,name,segment,priority
+NVDA,NVIDIA,AI compute,1
+AMD,AMD,AI compute,1
+AVGO,Broadcom,AI compute,1
+TSM,TSMC,Foundry,1
+INTC,Intel,IDM and foundry,1
+005930.KS,Samsung Electronics,Memory and foundry,1
+000660.KS,SK hynix,Memory,1
+MU,Micron,Memory,1
+ASML,ASML,Lithography,1
+ASM.AS,ASM International,Equipment,1
+AMAT,Applied Materials,Equipment,1
+LRCX,Lam Research,Equipment,1
+KLAC,KLA,Equipment,1
+8035.T,Tokyo Electron,Equipment,1
+TER,Teradyne,Test,2
+ATEYY,Advantest,Test,2
+ASX,ASE Technology,Packaging,2
+AMKR,Amkor,Packaging,2
+ENTG,Entegris,Materials,2
+SOI.PA,Soitec,Materials,2
+3436.T,SUMCO,Materials,2
+4063.T,Shin-Etsu Chemical,Materials,2
+QCOM,Qualcomm,Fabless,2
+MRVL,Marvell,Fabless,2
+ARM,Arm,IP,2
+SNPS,Synopsys,EDA,2
+CDNS,Cadence,EDA,2
+NXPI,NXP,Automotive and industrial,2
+STM,STMicroelectronics,Automotive and industrial,2
+IFX.DE,Infineon,Power and automotive,2
+MSFT,Microsoft,Hyperscaler,2
+AMZN,Amazon,Hyperscaler,2
+GOOGL,Alphabet,Hyperscaler,2
+META,Meta,Hyperscaler,2

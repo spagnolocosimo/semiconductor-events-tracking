@@ -1,0 +1,2 @@
+external_id,company,event_type,event_date,published_date,fiscal_period,title,source_url,status,is_demo
+synthetic-call,DEMO,earnings_call,2026-12-10,2026-11-20,FY2026Q4,Synthetic earnings call,https://example.com/demo,completed,1

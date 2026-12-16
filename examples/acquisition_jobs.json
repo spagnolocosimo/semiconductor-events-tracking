@@ -1,0 +1,38 @@
+[
+  {
+    "event_id": "demo-memory-2026q2",
+    "source_url": "https://example.com/demo-memory/q2",
+    "published_date": "2026-07-20",
+    "rights": "demo",
+    "language": "en",
+    "job_id": "demo-1",
+    "method": "local_text",
+    "locator": "examples/memory_q2.txt",
+    "rights_basis": "Synthetic example created for this repository",
+    "completeness": "unknown"
+  },
+  {
+    "event_id": "demo-memory-2026q3",
+    "source_url": "https://example.com/demo-memory/q3",
+    "published_date": "2026-10-20",
+    "rights": "demo",
+    "language": "en",
+    "job_id": "demo-2",
+    "method": "local_text",
+    "locator": "examples/memory_q3.txt",
+    "rights_basis": "Synthetic example created for this repository",
+    "completeness": "unknown"
+  },
+  {
+    "event_id": "demo-equipment-2026q3",
+    "source_url": "https://example.com/demo-equipment/q3",
+    "published_date": "2026-10-21",
+    "rights": "demo",
+    "language": "en",
+    "job_id": "demo-3",
+    "method": "local_text",
+    "locator": "examples/equipment_q3.txt",
+    "rights_basis": "Synthetic example created for this repository",
+    "completeness": "unknown"
+  }
+]

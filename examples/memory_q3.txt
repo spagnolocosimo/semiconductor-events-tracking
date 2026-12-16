@@ -1,0 +1,8 @@
+[CEO | Synthetic executive | prepared]
+HBM demand is accelerating. We are expanding capacity for HBM. Advanced packaging remains fully booked.
+[CFO | Synthetic finance officer | prepared]
+We expect to increase capex next year. HBM revenue is rising.
+[analyst | Synthetic analyst | qa]
+Could you face delays in hybrid bonding?
+[CEO | Synthetic executive | qa]
+We do not expect delays in our production ramp.

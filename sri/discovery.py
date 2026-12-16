@@ -128,4 +128,9 @@ def export_discovery(db,out,include_demo=False):
         with (out/(name+'.csv')).open('w',encoding='utf-8',newline='') as f:
             w=csv.DictWriter(f,fieldnames=[c[0] for c in cur.description]); w.writeheader(); w.writerows([{k:("'"+v if isinstance(v,str) and v.lstrip().startswith(('=','+','-','@')) else v) for k,v in r.items()} for r in rows])
     (out/'discovery.json').write_text(json.dumps(data,indent=2),encoding='utf-8')
-    return {k:len(v) for k,v in data.items()}
+    health=[dict(r) for r in db.execute('''SELECT s.source_id,s.company,s.provider,s.enabled,r.finished_at,r.status,r.records, (SELECT COUNT(*) FROM event_sources es JOIN events e ON e.event_id=es.event_id WHERE es.source_id=s.source_id AND e.is_demo=0) AS cumulative_records FROM discovery_sources s LEFT JOIN discovery_runs r ON r.run_id=(SELECT MAX(run_id) FROM discovery_runs WHERE source_id=s.source_id) ORDER BY s.source_id''')]
+    fields=['source_id','company','provider','enabled','finished_at','status','records','cumulative_records']
+    with (out/'source_health.csv').open('w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(health)
+    (out/'source_health.json').write_text(json.dumps(health,indent=2),encoding='utf-8')
+    return {**{k:len(v) for k,v in data.items()},'source_health':len(health)}

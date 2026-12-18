@@ -14,9 +14,9 @@
     "company": "NVDA",
     "provider": "rss",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:13.167675+00:00",
+    "finished_at": "2026-12-18T11:18:04.470641+00:00",
     "status": "ok",
-    "records": 1,
+    "records": 0,
     "cumulative_records": 1
   },
   {
@@ -24,7 +24,7 @@
     "company": "AMAT",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:13.526060+00:00",
+    "finished_at": "2026-12-18T11:18:04.914615+00:00",
     "status": "ok",
     "records": 15,
     "cumulative_records": 15
@@ -34,7 +34,7 @@
     "company": "AMD",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:13.871562+00:00",
+    "finished_at": "2026-12-18T11:18:05.339991+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -44,7 +44,7 @@
     "company": "AMKR",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:14.483185+00:00",
+    "finished_at": "2026-12-18T11:18:05.679070+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -54,7 +54,7 @@
     "company": "AMZN",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:14.803243+00:00",
+    "finished_at": "2026-12-18T11:18:06.029074+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -64,7 +64,7 @@
     "company": "AVGO",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:15.128548+00:00",
+    "finished_at": "2026-12-18T11:18:06.342231+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -74,7 +74,7 @@
     "company": "CDNS",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:15.440194+00:00",
+    "finished_at": "2026-12-18T11:18:06.694451+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -84,7 +84,7 @@
     "company": "ENTG",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:15.783105+00:00",
+    "finished_at": "2026-12-18T11:18:07.076662+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -94,7 +94,7 @@
     "company": "GOOGL",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:16.089397+00:00",
+    "finished_at": "2026-12-18T11:18:07.457461+00:00",
     "status": "ok",
     "records": 12,
     "cumulative_records": 12
@@ -104,7 +104,7 @@
     "company": "INTC",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:16.421333+00:00",
+    "finished_at": "2026-12-18T11:18:07.873771+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -114,7 +114,7 @@
     "company": "KLAC",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:16.739164+00:00",
+    "finished_at": "2026-12-18T11:18:08.357034+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -124,7 +124,7 @@
     "company": "LRCX",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:17.063472+00:00",
+    "finished_at": "2026-12-18T11:18:08.737477+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -134,7 +134,7 @@
     "company": "META",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:17.371381+00:00",
+    "finished_at": "2026-12-18T11:18:09.144854+00:00",
     "status": "ok",
     "records": 10,
     "cumulative_records": 10
@@ -144,7 +144,7 @@
     "company": "MRVL",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:17.696509+00:00",
+    "finished_at": "2026-12-18T11:18:09.462574+00:00",
     "status": "ok",
     "records": 18,
     "cumulative_records": 18
@@ -154,7 +154,7 @@
     "company": "MSFT",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:18.029175+00:00",
+    "finished_at": "2026-12-18T11:18:09.782637+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -164,17 +164,17 @@
     "company": "MU",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:18.353410+00:00",
+    "finished_at": "2026-12-18T11:18:10.178678+00:00",
     "status": "ok",
-    "records": 15,
-    "cumulative_records": 15
+    "records": 16,
+    "cumulative_records": 16
   },
   {
     "source_id": "sec-nvda",
     "company": "NVDA",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:18.696343+00:00",
+    "finished_at": "2026-12-18T11:18:10.503624+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -184,7 +184,7 @@
     "company": "QCOM",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:19.016691+00:00",
+    "finished_at": "2026-12-18T11:18:10.867529+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -194,7 +194,7 @@
     "company": "SNPS",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:19.333838+00:00",
+    "finished_at": "2026-12-18T11:18:11.228277+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
@@ -204,7 +204,7 @@
     "company": "TER",
     "provider": "sec",
     "enabled": 1,
-    "finished_at": "2026-12-17T11:40:19.658708+00:00",
+    "finished_at": "2026-12-18T11:18:11.567645+00:00",
     "status": "ok",
     "records": 16,
     "cumulative_records": 16
